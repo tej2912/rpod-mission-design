@@ -1,6 +1,22 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="RPOD mission design: docking windows and approach" width="100%">
+</picture>
+
 # RPOD mission design: docking windows and approach
 
 Finds when a spinning target in a 550 km sun-synchronous orbit can be docked with, then plans the final approach. A window needs sunlight, a ground-station pass and a 30-60 deg sun angle on the docking port, all for at least 9 minutes.
+
+<table>
+<tr>
+<td width="50%"><img src="plots/approach_3d.png" alt="Final approach in 3D"><br>Final approach in 3D</td>
+<td width="50%"><img src="plots/target_spinning.png" alt="How the target spins"><br>How the target spins</td>
+</tr>
+<tr>
+<td width="50%"><img src="plots/ground_track.png" alt="Ground tracks and stations"><br>Ground tracks and stations</td>
+<td width="50%"><img src="plots/other_orbit_timeline.png" alt="Docking windows on the alternate orbit"><br>Docking windows on the alternate orbit</td>
+</tr>
+</table>
 
 ## Results
 
