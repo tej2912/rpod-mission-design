@@ -1,0 +1,4 @@
+run,ltan_mean_sun_min,ltan_mean_sun_max,ltan_true_sun_min,ltan_true_sun_max,n_windows,longest_all_ok_min,longest_station,longest_start_utc
+"Case A as specified (mean Sun, mean 550 km)",10.4990,10.4994,10.3923,10.4096,0,7.70,Wellington,2026-07-12 23:12:07
+Check C: node from the true Sun,10.5633,10.5637,10.4566,10.4739,0,7.68,Wellington,2026-07-12 23:12:11
+Check D: 550 km osculating,10.5026,10.5058,10.3990,10.4128,0,7.95,Wellington,2026-07-16 22:11:59

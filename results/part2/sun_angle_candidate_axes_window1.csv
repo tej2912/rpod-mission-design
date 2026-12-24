@@ -1,0 +1,8 @@
+docking_axis,sun_angle_start_deg,sun_angle_end_deg,min_deg,max_deg,meets_30_60
+"+V-bar (approach from ahead)",28.51,56.85,28.51,56.85,False
+"-V-bar (approach from behind)",151.49,123.15,123.15,151.49,False
+"-R-bar (port to nadir, approach from below)",110.61,140.60,110.61,140.60,False
+"+R-bar (port to zenith, approach from above)",69.39,39.40,39.40,69.39,False
+"+H-bar (approach from +cross-track)",71.19,71.19,71.19,71.19,False
+"-H-bar (approach from -cross-track)",108.81,108.81,108.81,108.81,False
+"SELECTED: +V-bar, port canted 5 deg to -H",32.08,58.89,32.08,58.89,True

@@ -1,0 +1,9 @@
+id,epoch_UTC,t_from_window_start_s,description,type,dv_radial_mps,dv_alongtrack_mps,dv_crosstrack_mps,dv_magnitude_mps
+M1,2026-07-11 09:30:09,0,"Transfer departure burn (S0 -> HP1, 30 m on approach axis)",impulse,0.49155,-0.33292,-0.10612,0.60309
+M2,2026-07-11 09:33:39,210,"HP1 arrival + start of straight-line closing (combined)",impulse,-0.26700,0.38356,0.11921,0.48231
+C1,2026-07-11 09:33:39,210,"Continuous radial thrust, straight line 30 -> 10 m (160 s)",continuous,0.04363,0.00000,-0.00033,0.04363
+M3,2026-07-11 09:36:19,370,"Braking burn at final hold point HP2 (10 m)",impulse,0.00000,0.12452,-0.01089,0.12500
+H,2026-07-11 09:36:19,370,"Hold at HP2 (30 s), cross-track offset compensation",hold,0.00000,0.00000,0.00003,0.00003
+M4,2026-07-11 09:36:49,400,"Final translation start (10 m -> contact)",impulse,-0.00000,-0.07970,0.00697,0.08000
+C2,2026-07-11 09:36:49,400,"Continuous radial thrust, final translation (125 s)",continuous,0.02181,0.00000,-0.00007,0.02181
+TOTAL,,,,,,,,1.35587

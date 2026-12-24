@@ -1,0 +1,3 @@
+window_id,ground_station,window_start_UTC,window_end_UTC,duration_min,latest_approach_start_UTC,start_epoch_margin_min,sun_angle_min_deg,sun_angle_max_deg,max_elevation_deg,gs_pass_AOS_UTC,gs_pass_LOS_UTC,beta_deg
+1,Svalbard,2026-07-11 09:30:09,2026-07-11 09:39:15,9.10,2026-07-11 09:30:15,0.10,30.17,55.98,31.18,2026-07-11 09:29:54,2026-07-11 09:39:15,18.81
+2,Svalbard,2026-07-12 09:26:30,2026-07-12 09:35:50,9.33,2026-07-12 09:26:50,0.33,30.77,54.45,30.45,2026-07-12 09:26:30,2026-07-12 09:35:50,18.88

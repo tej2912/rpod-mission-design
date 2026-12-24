@@ -1,0 +1,18 @@
+case,n_docking_windows,longest_all_constraint_interval_min,station
+"Baseline (mean elements, u0=0, A^T q, penumbra=eclipse, el>=5)",0,7.68,Wellington
+"Cowell J2, osculating initial state",0,8.50,Wellington
+"Penumbra counted as sunlit",0,7.68,Wellington
+"Min. elevation 0 deg",0,8.85,Wellington
+"Quaternion applied as A q (opposite convention)",0,1.42,Svalbard
+"Descending node at 10:30 (LTDN)",3,9.33,Svalbard
+"Initial argument of latitude u0 = 30 deg",0,8.37,Wellington
+"Initial argument of latitude u0 = 60 deg",0,8.63,Wellington
+"Initial argument of latitude u0 = 90 deg",0,7.37,Wellington
+"Initial argument of latitude u0 = 120 deg",0,7.63,Wellington
+"Initial argument of latitude u0 = 150 deg",0,7.88,Wellington
+"Initial argument of latitude u0 = 180 deg",0,8.17,Wellington
+"Initial argument of latitude u0 = 210 deg",0,7.42,Wellington
+"Initial argument of latitude u0 = 240 deg",0,7.42,Wellington
+"Initial argument of latitude u0 = 270 deg",0,8.40,Wellington
+"Initial argument of latitude u0 = 300 deg",0,8.68,Wellington
+"Initial argument of latitude u0 = 330 deg",0,7.87,Wellington

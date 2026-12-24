@@ -1,0 +1,149 @@
+{
+  "stats": {
+    "case": "B_LTDN",
+    "case_label": "Case B - operational: descending node at 10:30 LMST",
+    "propagator": "gmat",
+    "a_km": 6928.137,
+    "inc_deg": 97.59295502837809,
+    "raan0_deg": 256.82965967098426,
+    "period_min": 95.77248973123528,
+    "raan_dot_deg_day": 0.9856473598947983,
+    "n_epochs": 864001,
+    "frac_sunlit": 0.6377110674640423,
+    "frac_illum": 0.20495693870724688,
+    "frac_any_gs": 0.1389813206234715,
+    "frac_all": 0.046476798059261505,
+    "beta_min": 18.72756936513572,
+    "beta_max": 19.42344364047655,
+    "port_cone_deg": 15.189412551351712,
+    "port_cone_min_deg": 4.997500449410376,
+    "spin_rate_deg_s": 1.3078414889330796,
+    "n_windows": 2,
+    "checks": {
+      "eclipse_state_agreement": 0.997614586094229,
+      "eclipse_mismatch_s": 2061,
+      "contact_aos_los_max_diff_s": 1.0220000001136214,
+      "contact_aos_los_mean_diff_s": 0.5026325301218584,
+      "n_gmat_contacts": 249
+    },
+    "runtime_s": 9.66865849494934
+  },
+  "near_miss": [
+    {
+      "station": "Svalbard",
+      "start_s": 960990.0,
+      "end_s": 961550.0,
+      "duration_s": 560.0,
+      "start_utc": "2026-07-12 09:26:30",
+      "end_utc": "2026-07-12 09:35:50"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 874809.0,
+      "end_s": 875355.0,
+      "duration_s": 546.0,
+      "start_utc": "2026-07-11 09:30:09",
+      "end_utc": "2026-07-11 09:39:15"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1058707.0,
+      "end_s": 1059192.0,
+      "duration_s": 485.0,
+      "start_utc": "2026-07-13 12:35:07",
+      "end_utc": "2026-07-13 12:43:12"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1575904.0,
+      "end_s": 1576377.0,
+      "duration_s": 473.0,
+      "start_utc": "2026-07-19 12:15:04",
+      "end_utc": "2026-07-19 12:22:57"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1213865.0,
+      "end_s": 1214324.0,
+      "duration_s": 459.0,
+      "start_utc": "2026-07-15 07:41:05",
+      "end_utc": "2026-07-15 07:48:44"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 805820.0,
+      "end_s": 806272.0,
+      "duration_s": 452.0,
+      "start_utc": "2026-07-10 14:20:20",
+      "end_utc": "2026-07-10 14:27:52"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1392025.0,
+      "end_s": 1392447.0,
+      "duration_s": 422.0,
+      "start_utc": "2026-07-17 09:10:25",
+      "end_utc": "2026-07-17 09:17:27"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1323044.0,
+      "end_s": 1323461.0,
+      "duration_s": 417.0,
+      "start_utc": "2026-07-16 14:00:44",
+      "end_utc": "2026-07-16 14:07:41"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1053012.0,
+      "end_s": 1053422.0,
+      "duration_s": 410.0,
+      "start_utc": "2026-07-13 11:00:12",
+      "end_utc": "2026-07-13 11:07:02"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 1484069.0,
+      "end_s": 1484472.0,
+      "duration_s": 403.0,
+      "start_utc": "2026-07-18 10:44:29",
+      "end_utc": "2026-07-18 10:51:12"
+    }
+  ],
+  "windows": [
+    {
+      "station": "Svalbard",
+      "start_s": 874809.0,
+      "end_s": 875355.0,
+      "duration_s": 546.0,
+      "latest_start_s": 874815.0,
+      "sun_angle_min": 30.169413623408946,
+      "sun_angle_max": 55.97890616203853,
+      "elev_max": 31.181241666442542,
+      "pass_start_s": 874794.0,
+      "pass_end_s": 875355.0,
+      "beta_deg": 18.80654637183162,
+      "id": 1,
+      "start_utc": "2026-07-11 09:30:09",
+      "end_utc": "2026-07-11 09:39:15",
+      "latest_start_utc": "2026-07-11 09:30:15"
+    },
+    {
+      "station": "Svalbard",
+      "start_s": 960990.0,
+      "end_s": 961550.0,
+      "duration_s": 560.0,
+      "latest_start_s": 961010.0,
+      "sun_angle_min": 30.769736421314633,
+      "sun_angle_max": 54.45190269856148,
+      "elev_max": 30.44628003895255,
+      "pass_start_s": 960990.0,
+      "pass_end_s": 961550.0,
+      "beta_deg": 18.875641024889596,
+      "id": 2,
+      "start_utc": "2026-07-12 09:26:30",
+      "end_utc": "2026-07-12 09:35:50",
+      "latest_start_utc": "2026-07-12 09:26:50"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+id,name,min_range_m,range_after_orbit_m
+1,"Radial-down (-R)",10.000,10.0
+2,"Retrograde (-V)",1.382,1731.7
+3,"Posigrade (+V)",10.000,1711.7
+4,"Radial-up (+R)",10.000,10.0
+5,"Down + retro (-R,-V)/sqrt2",7.569,1227.4
+6,"Down + posigrade (-R,+V)/sqrt2",10.000,1207.5

@@ -1,0 +1,114 @@
+{
+  "stats": {
+    "case": "A_LTAN",
+    "case_label": "Case A - as specified: ascending node at 10:30 LMST",
+    "propagator": "gmat",
+    "a_km": 6928.137,
+    "inc_deg": 97.59295502837809,
+    "raan0_deg": 76.82965967098426,
+    "period_min": 95.77248973123528,
+    "raan_dot_deg_day": 0.9856473598947983,
+    "n_epochs": 864001,
+    "frac_sunlit": 0.6420420809698137,
+    "frac_illum": 0.23171269477697365,
+    "frac_any_gs": 0.14136673452924245,
+    "frac_all": 0.008643508514457738,
+    "beta_min": -25.19803274759954,
+    "beta_max": -24.89824037060076,
+    "port_cone_deg": 15.189412551351712,
+    "port_cone_min_deg": 4.997500449410376,
+    "spin_rate_deg_s": 1.3078414889330796,
+    "n_windows": 0,
+    "checks": {
+      "eclipse_state_agreement": 0.9974907436449726,
+      "eclipse_mismatch_s": 2168,
+      "contact_aos_los_max_diff_s": 1.0320000000065193,
+      "contact_aos_los_mean_diff_s": 0.4990910852692079,
+      "n_gmat_contacts": 258
+    },
+    "runtime_s": 9.30964183807373
+  },
+  "near_miss": [
+    {
+      "station": "Wellington",
+      "start_s": 1010527.0,
+      "end_s": 1010989.0,
+      "duration_s": 462.0,
+      "start_utc": "2026-07-12 23:12:07",
+      "end_utc": "2026-07-12 23:19:49"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 924375.0,
+      "end_s": 924792.0,
+      "duration_s": 417.0,
+      "start_utc": "2026-07-11 23:16:15",
+      "end_utc": "2026-07-11 23:23:12"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1441583.0,
+      "end_s": 1441969.0,
+      "duration_s": 386.0,
+      "start_utc": "2026-07-17 22:56:23",
+      "end_utc": "2026-07-17 23:02:49"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1533403.0,
+      "end_s": 1533744.0,
+      "duration_s": 341.0,
+      "start_utc": "2026-07-19 00:26:43",
+      "end_utc": "2026-07-19 00:32:24"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1355439.0,
+      "end_s": 1355776.0,
+      "duration_s": 337.0,
+      "start_utc": "2026-07-16 23:00:39",
+      "end_utc": "2026-07-16 23:06:16"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 838260.0,
+      "end_s": 838593.0,
+      "duration_s": 333.0,
+      "start_utc": "2026-07-10 23:21:00",
+      "end_utc": "2026-07-10 23:26:33"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1096889.0,
+      "end_s": 1097187.0,
+      "duration_s": 298.0,
+      "start_utc": "2026-07-13 23:11:29",
+      "end_utc": "2026-07-13 23:16:27"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1614072.0,
+      "end_s": 1614362.0,
+      "duration_s": 290.0,
+      "start_utc": "2026-07-19 22:51:12",
+      "end_utc": "2026-07-19 22:56:02"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1447274.0,
+      "end_s": 1447535.0,
+      "duration_s": 261.0,
+      "start_utc": "2026-07-18 00:31:14",
+      "end_utc": "2026-07-18 00:35:35"
+    },
+    {
+      "station": "Wellington",
+      "start_s": 1269336.0,
+      "end_s": 1269580.0,
+      "duration_s": 244.0,
+      "start_utc": "2026-07-15 23:05:36",
+      "end_utc": "2026-07-15 23:09:40"
+    }
+  ],
+  "windows": []
+}

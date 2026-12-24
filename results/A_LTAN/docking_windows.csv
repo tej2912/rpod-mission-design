@@ -1,0 +1,1 @@
+window_id,ground_station,window_start_UTC,window_end_UTC,duration_min,latest_approach_start_UTC,start_epoch_margin_min,sun_angle_min_deg,sun_angle_max_deg,max_elevation_deg,gs_pass_AOS_UTC,gs_pass_LOS_UTC,beta_deg

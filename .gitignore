@@ -1,0 +1,7 @@
+__pycache__/
+# ephemerides written by GMAT, about 5 MB each (regenerate with code/gmat_run.py)
+gmat/output/*.e
+# kept locally
+*.docx
+report/
+code/build_report.py

@@ -1,0 +1,33 @@
+n = 1.094824e-03 rad/s, period 95.65 min
+Window: 2026-07-11 09:30:09 -> 2026-07-11 09:39:15 (546 s)
+  +V-bar (approach from ahead)                      28.51- 56.85  ok=False
+  -V-bar (approach from behind)                    123.15-151.49  ok=False
+  -R-bar (port to nadir, approach from below)      110.61-140.60  ok=False
+  +R-bar (port to zenith, approach from above)      39.40- 69.39  ok=False
+  +H-bar (approach from +cross-track)               71.19- 71.19  ok=False
+  -H-bar (approach from -cross-track)              108.81-108.81  ok=False
+  SELECTED: +V-bar, port canted 5 deg to -H         32.08- 58.89  ok=True
+v0+ after M1: [ 0.49154973 -0.33291692 -0.10611525]  v- at HP1: [ 0.26699589 -0.50808871 -0.10831301]
+  M1  t=     0s  dv=(+0.4915,-0.3329,-0.1061)  |dv|=0.6031  Transfer departure burn (S0 -> HP1, 30 m on approach axis)
+  M2  t=   210s  dv=(-0.2670,+0.3836,+0.1192)  |dv|=0.4823  HP1 arrival + start of straight-line closing (combined)
+  C1  t=   210s  dv=(+0.0436,+0.0000,-0.0003)  |dv|=0.0436  Continuous radial thrust, straight line 30 -> 10 m (160 s)
+  M3  t=   370s  dv=(+0.0000,+0.1245,-0.0109)  |dv|=0.1250  Braking burn at final hold point HP2 (10 m)
+  H   t=   370s  dv=(+0.0000,+0.0000,+0.0000)  |dv|=0.0000  Hold at HP2 (30 s), cross-track offset compensation
+  M4  t=   400s  dv=(-0.0000,-0.0797,+0.0070)  |dv|=0.0800  Final translation start (10 m -> contact)
+  C2  t=   400s  dv=(+0.0218,+0.0000,-0.0001)  |dv|=0.0218  Continuous radial thrust, final translation (125 s)
+  to HP2: 1.2540 m/s   total incl. final translation: 1.3559 m/s
+  contact at t=525s, window 546s
+  safety: M2 missed: free drift after M1                          min range 14.70 m at 256s
+  safety: Radial thrust lost at start of 30->10 m line            min range 7.47 m at 220s
+  safety: Hold at HP2 (perturbed by 1 cm/s radial-up)             min range 7.79 m at 4897s
+  CAM Radial-down (-R)                 min 10.00 m  after 1 orbit 10.0 m
+  CAM Retrograde (-V)                  min 1.38 m  after 1 orbit 1731.7 m
+  CAM Posigrade (+V)                   min 10.00 m  after 1 orbit 1711.7 m
+  CAM Radial-up (+R)                   min 10.00 m  after 1 orbit 10.0 m
+  CAM Down + retro (-R,-V)/sqrt2       min 7.57 m  after 1 orbit 1227.4 m
+  CAM Down + posigrade (-R,+V)/sqrt2   min 10.00 m  after 1 orbit 1207.5 m
+  ALT R-bar (from below)                            1.5521 m/s
+  ALT Direct 2-impulse S0 -> HP2 (no straight line) 0.7834 m/s
+  ALT +V-bar (selected)                             1.3559 m/s
+  drift sensitivity: 1.1667413963460265 [0.         0.13137884 0.        ]
+  trade min dv 0.27743466609511647 at T 1050.0
